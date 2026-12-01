@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://regivaldsud.github.io/hto-site/sitemap.xml
