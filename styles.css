@@ -95,7 +95,7 @@ svg use{pointer-events:none}
 .hero-in{position:relative;z-index:1;max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:start}
 .hero h1{font-size:var(--t4);font-weight:800;letter-spacing:-.025em;max-width:16ch}
 .hero-sub{margin-top:20px;font-size:1.08rem;color:#c6d0bd;max-width:52ch}
-.busca{margin-top:32px;display:grid;grid-template-columns:1fr 1fr .7fr auto;gap:10px;align-items:end;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px}
+.busca{margin-top:32px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(84px,.7fr) auto;gap:10px;align-items:end;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px}
 .busca label{display:flex;flex-direction:column;gap:6px;font-size:.8rem;color:#b9c4b0}
 .busca input,.busca select{min-width:0;width:100%;height:46px;border-radius:8px;border:1px solid rgba(255,255,255,.45);background:#121a10;color:#eef0e8;padding:0 12px;font:500 .95rem 'Inter',sans-serif;color-scheme:dark}
 .resposta{margin-top:16px;min-height:1px}
