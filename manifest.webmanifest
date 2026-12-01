@@ -6,8 +6,8 @@
   "start_url": "./?origem=app",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#141d12",
-  "theme_color": "#1d2a19",
+  "background_color": "#14100e",
+  "theme_color": "#14100e",
   "icons": [
     { "src": "img/HTO-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "img/HTO-512.png", "sizes": "512x512", "type": "image/png" },

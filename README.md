@@ -6,9 +6,13 @@ HTML, CSS e JavaScript puros, sem biblioteca, sem rastreador e com fontes locais
 O que o hóspede faz nele:
 
 - vê os apartamentos, a planta, as diárias e onde fica o hotel;
-- consulta as **vagas ao vivo** (quadro dos próximos dias e calendário de 90 dias);
-- **solicita a vaga**: o pedido cai direto na fila do app, em Reservas → Pré-reservas, marcado "🌐 veio do site" com o e-mail;
-- entra na **Minha área** com o e-mail e o documento do pedido, acompanha a situação e cancela.
+- consulta as **vagas ao vivo**: o painel (hoje, próxima noite com vaga, noites com vaga em 30 dias e as próximas 14 noites) e o calendário de 90 dias, que se atualizam sozinhos a cada minuto;
+- **solicita a vaga**, com um resumo e uma estimativa enquanto preenche: o pedido cai direto na fila do app, em Reservas → Pré-reservas, marcado "🌐 veio do site" com o e-mail;
+- **acompanha** na **Minha área** (e-mail + documento): linha do tempo do pedido, que se atualiza sozinha, e cancelamento;
+- recebe **e-mail automático** do hotel quando o pedido chega e quando é decidido, se o hotel ligou o envio (no app: Reservas → Pré-reservas → E-mail automático).
+
+Identidade: o Encontro das Águas, em Manaus — o escuro do rio Negro, a areia do Solimões e o
+laranja do pôr do sol. Para levar o site ao **Cloudflare**, siga `cloudflare/LEIA-ME.md`.
 
 ## Como o site conversa com o app
 
@@ -38,7 +42,10 @@ indica o telefone.
 ## O que editar
 
 **Só `hotel-dados.js`**: endereço, telefone, WhatsApp, e-mail, diárias, planta e o
-endereço da API (`api`). `python conferir_dados.py` lista o que falta.
+endereço da API (`api`). `python conferir_dados.py` lista o que falta e confere a
+segurança da página (CSP, nada de terceiros, nada de HTML montado com texto).
+Trocou a API? `python conferir_dados.py --ajustar-csp` escreve o endereço novo na
+política de segurança (`index.html` e `_headers`).
 
 ## Ver no computador
 

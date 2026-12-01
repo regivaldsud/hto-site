@@ -1,7 +1,7 @@
 /* Guarda só a casca do site (páginas, estilo, fontes, ícones) para abrir
    rápido e sem internet. As vagas e os pedidos NUNCA vêm do cache: vão
    sempre ao sistema da recepção. Mudou o site? Troque a VERSAO. */
-var VERSAO = 'hto-site-4.46.0-b';
+var VERSAO = 'hto-site-4.47.0';
 var CASCA = ['./', 'index.html', 'styles.css', 'app.js', 'tema.js', 'hotel-dados.js', 'manifest.webmanifest',
   'fonts/archivo-latin.woff2', 'fonts/inter-latin.woff2', 'fonts/inter-latin-ext.woff2', 'fonts/roboto-mono-latin.woff2',
   'img/mark.svg', 'img/favicon.svg', 'img/HTO-192.png'];

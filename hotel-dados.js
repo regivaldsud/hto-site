@@ -59,11 +59,11 @@ window.HOTEL = {
       'solteiros2','casal-2solteiros','casal','casal','casal','casal','casal','casal' ] },
   ],
   tipos: {
-    'casal':            { nome: 'Casal',                 pessoas: 2, icone: 'bed',   cor: '#d9b95b' },
-    'casal-solteiro':   { nome: 'Casal + 1 solteiro',    pessoas: 3, icone: 'bed',   cor: '#6fae4a' },
-    'casal-2solteiros': { nome: 'Casal + 2 solteiros',   pessoas: 4, icone: 'users', cor: '#4aa3a2' },
-    'solteiros2':       { nome: '2 solteiros',           pessoas: 2, icone: 'bed1',  cor: '#8b7fd1' },
-    'solteiros3':       { nome: '3 solteiros',           pessoas: 3, icone: 'bed1',  cor: '#d98a5b' },
+    'casal':            { nome: 'Casal',                 pessoas: 2, icone: 'bed',   cor: '#e3b34f' },
+    'casal-solteiro':   { nome: 'Casal + 1 solteiro',    pessoas: 3, icone: 'bed',   cor: '#f08a4b' },
+    'casal-2solteiros': { nome: 'Casal + 2 solteiros',   pessoas: 4, icone: 'users', cor: '#5fa0d6' },
+    'solteiros2':       { nome: '2 solteiros',           pessoas: 2, icone: 'bed1',  cor: '#a98be0' },
+    'solteiros3':       { nome: '3 solteiros',           pessoas: 3, icone: 'bed1',  cor: '#e07a9e' },
   },
 
   /* ── TARIFAS (do HTO: Sistema → Tarifas). Valores em reais. ───────────
